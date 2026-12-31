@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" font-family="Segoe UI,Arial,sans-serif" fill="#3a2a22" role="img" aria-label="GitHub stats of demo (sample data)">
+<style>.f{animation:in .6s both}@keyframes in{from{opacity:0}to{opacity:1}}</style>
+<rect x="1" y="1" width="478" height="258" rx="14" fill="#FAF9F6" stroke="#D64A17" stroke-width="2"/>
+<text x="32" y="46" font-size="22" font-weight="700">Demo Developer</text>
+<text x="32" y="68" font-size="14" fill="#D64A17">@demo (sample data)</text>
+<g class="f" style="animation-delay:0s" transform="translate(32 0)"><text y="122" font-size="30" font-weight="700" fill="#D64A17">128</text><text y="144" font-size="13">Stars</text></g><g class="f" style="animation-delay:0.15s" transform="translate(142 0)"><text y="122" font-size="30" font-weight="700" fill="#D64A17">34</text><text y="144" font-size="13">Repos</text></g><g class="f" style="animation-delay:0.3s" transform="translate(252 0)"><text y="122" font-size="30" font-weight="700" fill="#D64A17">21</text><text y="144" font-size="13">Forks</text></g><g class="f" style="animation-delay:0.44999999999999996s" transform="translate(362 0)"><text y="122" font-size="30" font-weight="700" fill="#D64A17">56</text><text y="144" font-size="13">Followers</text></g>
+<text x="32" y="178" font-size="13">Current streak: 12 days</text>
+<text x="32" y="196" font-size="11">Languages by repo count</text>
+<rect x="32" y="204" width="416" height="10" fill="#3a2a22" opacity=".15"/><rect x="32" y="204" width="228.8" height="10" fill="#D64A17" opacity="1"/><rect x="260.8" y="204" width="124.80000000000001" height="10" fill="#D64A17" opacity="0.7"/><rect x="385.6" y="204" width="62.400000000000006" height="10" fill="#D64A17" opacity="0.4"/>
+<text x="32" y="236" font-size="12">JavaScript 55%, Python 30%, CSS 15%</text>
+</svg>
