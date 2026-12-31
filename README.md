@@ -1,3 +1,3 @@
-# portfolio-card-web
+# git-portfoliocard-web
 
-Landing page for portfolio-card. Set `API` in index.html, then import this repo in Vercel (no build step).
+Website for Git-portfoliocard. Set `API` in app.js, then import this repo in Vercel (no build step).
